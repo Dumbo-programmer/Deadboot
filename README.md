@@ -1,5 +1,15 @@
 # DEADBOOT
 
+[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
+[![Built with Vite](https://img.shields.io/badge/built%20with-Vite-646CFF.svg)](https://vitejs.dev)
+[![Vanilla JS](https://img.shields.io/badge/stack-Vanilla%20JS%20%2B%20Canvas-yellow.svg)]
+[![Play free in browser](https://img.shields.io/badge/play-free%20in%20browser-33ff88.svg)]
+
+
+A free browser platformer where **every death leaves a solid ghost block and rewrites the level**. No install, no account, no ads.
+
+Explore 10 handcrafted rooms, death-triggered mutations and patch cards, a custom level builder, endless procedurally generated parkour, three story endings (DELETE / KEEP RUNNING / SEND), unlockable cutscenes, 9 collectible files, mobile touch controls, and accessibility options (CRT filter, reduced effects, shake and flash reduction).
+
 
 ## How to play
 
@@ -66,8 +76,29 @@ node tests/storage.test.mjs
 - **Deterministic Simulation**: `updatePlayer` (`src/player.js`), `stepHazards` (`src/hazards.js`), and `updatePlateDoorStates` (`src/world.js`) are DOM-free so `tools/validate.js` verifies room solvability, trait gating, no-op filtering, and plate/door linking offline under exact game physics.
 - **Audio**: Procedural Web Audio synthesizer (`src/audio/`), zero external audio files.
 
+## Deployment & SEO
+
+DEADBOOT is a static single-page game. Build and deploy the `dist/` folder to any static host (Vercel, Netlify, GitHub Pages, Cloudflare Pages, Firebase Hosting):
+
+```bash
+npm install
+npm run build     # output: dist/
+npm run preview   # preview production build locally
+```
+
+SEO is handled in `index.html`:
+
+- Page title, meta description, keywords, robots, author, publisher
+- Open Graph + Twitter Card tags with `/og-image.svg` social card
+- Canonical URL and hreflang alternate
+- JSON-LD `VideoGame` structured data with feature list
+- `<noscript>` keyword-rich fallback and an indexable About widget
+- `public/robots.txt` and `public/sitemap.xml` (copied to dist by Vite)
+
+Replace the canonical URL, `og:url`, Twitter site handle, and author email in `index.html` with your live domain before launch.
+
 ## Credits
 
-- **Design & Programming**: Tawhid Bin Omar (`tawhidbinomar@gmail.com`)
+- **Design & Programming**: Tawhid Bin Omar (`nokkhotropoth@gmail.com`)
 - **License**: [MIT](./LICENSE)
 

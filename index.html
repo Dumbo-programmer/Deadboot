@@ -6,13 +6,66 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
     />
-    <title>DEADBOOT</title>
-    <meta name="description" content="A platformer where dying rewrites the level." />
-    <meta property="og:title" content="DEADBOOT" />
-    <meta property="og:description" content="A platformer where dying rewrites the level." />
-    <meta property="og:type" content="website" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="language" content="English" />
+    <meta name="author" content="Tawhid Bin Omar" />
+    <meta name="author-email" content="nokkhotropoth@gmail.com" />
+    <meta name="publisher" content="DEADBOOT" />
+
+    <link rel="canonical" href="https://nokkhotropoth.pages.dev/" />
+    <link rel="alternate" hreflang="en" href="https://nokkhotropoth.pages.dev/" />
+
+    <meta property="og:type" content="game.website" />
+    <meta property="og:site_name" content="DEADBOOT" />
+    <meta property="og:title" content="DEADBOOT — Free Browser Platformer Where Dying Rewrites the Level" />
+    <meta
+      property="og:description"
+      content="Play DEADBOOT free online — a pixel-art platformer where every death leaves a ghost block and rewrites the room. 10 levels, death mutations, patch cards, custom level builder, endless parkour, 3 endings, cutscenes, mobile touch controls."
+    />
+    <meta property="og:url" content="https://nokkhotropoth.pages.dev/" />
+    <meta property="og:image" content="https://nokkhotropoth.pages.dev/og-image.svg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="DEADBOOT — neon green pixel-art platformer logo on black background" />
+
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@nokkhotropoth" />
+    <meta name="twitter:title" content="DEADBOOT — Free Browser Platformer Where Dying Rewrites the Level" />
+    <meta
+      name="twitter:description"
+      content="A platformer where dying rewrites the level. Play free in your browser — no install."
+    />
+    <meta name="twitter:image" content="https://nokkhotropoth.pages.dev/og-image.svg" />
+
+    <title>DEADBOOT — Free Browser Platformer Where Dying Rewrites the Level</title>
+    <meta
+      name="description"
+      content="Play DEADBOOT free online — a pixel-art platformer where every death leaves a ghost block and rewrites the room. Explore 10 handcrafted levels, death mutations, patch cards, a custom level builder, endless parkour, 3 story endings, cutscenes, collectible files, and mobile touch controls. No install required."
+    />
+    <meta name="keywords" content="free platformer game, browser platformer, indie platformer, pixel art platformer, play platformer online, death mechanic game, custom level builder, endless parkour, multiple endings game, platformer with level editor, free online games, DEADBOOT" />
+
+    <meta property="og:type" content="game.website" />
+    <meta property="og:site_name" content="DEADBOOT" />
+    <meta property="og:title" content="DEADBOOT — Free Browser Platformer Where Dying Rewrites the Level" />
+    <meta
+      property="og:description"
+      content="Play DEADBOOT free online — a pixel-art platformer where every death leaves a ghost block and rewrites the room. 10 levels, death mutations, patch cards, custom level builder, endless parkour, 3 endings, cutscenes, mobile touch controls."
+    />
+    <meta property="og:image" content="/og-image.svg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="DEADBOOT — neon green pixel-art platformer logo on black background" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DEADBOOT — Free Browser Platformer Where Dying Rewrites the Level" />
+    <meta
+      name="twitter:description"
+      content="A platformer where dying rewrites the level. Play free in your browser — no install."
+    />
+    <meta name="twitter:image" content="/og-image.svg" />
+
     <link rel="stylesheet" href="/src/fonts.css" />
+    <link rel="icon" href="/og-image.svg" />
     <style>
       * {
         box-sizing: border-box;
@@ -269,9 +322,127 @@
         font-size: 11px;
         touch-action: none;
       }
+      #about-card {
+        position: fixed;
+        inset-inline-end: 12px;
+        inset-block-end: 12px;
+        width: clamp(220px, 26vw, 320px);
+        border: 1px solid rgba(51, 255, 136, 0.35);
+        border-radius: 6px;
+        background: rgba(7, 11, 16, 0.85);
+        color: #d9ffea;
+        font-family: "Silkscreen", ui-monospace, monospace;
+        font-size: 11px;
+        line-height: 1.5;
+        z-index: 50;
+        pointer-events: auto;
+        box-shadow: 0 0 24px rgba(0, 0, 0, 0.6);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+      #about-card summary {
+        padding: 7px 10px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        cursor: pointer;
+        border-bottom: 1px solid rgba(51, 255, 136, 0.25);
+        color: #33ff88;
+        list-style: none;
+      }
+      #about-card details[open] > summary {
+        border-bottom: 1px solid rgba(255, 190, 85, 0.35);
+      }
+      #about-card .about-body {
+        padding: 8px 10px 10px;
+        font-size: 10px;
+        color: #b9ccc4;
+        overflow-y: auto;
+        max-height: 220px;
+      }
+      #about-card .about-body h3 {
+        margin: 6px 0 3px;
+        font-size: 11px;
+        color: #ffbe55;
+      }
+      #about-card .about-body p {
+        margin: 4px 0;
+      }
+      #about-card .about-body ul {
+        margin: 3px 0 6px;
+        padding-left: 14px;
+      }
+      #about-card .about-body li {
+        margin: 2px 0;
+      }
     </style>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "DEADBOOT",
+        "alternateName": ["deadboot", "DEADBOOT Game"],
+        "url": "/",
+        "description": "A free browser platformer where every death leaves a solid ghost block and rewrites the room. Explore 10 handcrafted levels, death-triggered mutations, patch cards, a custom level builder, endless parkour, three story endings, cutscenes, collectible files, and mobile touch controls.",
+        "applicationCategory": "Game",
+        "genre": ["Platformer", "Puzzle", "Indie", "Pixel Art"],
+        "gamePlatform": ["Web Browser", "Desktop", "Mobile"],
+        "operatingSystem": "ANY",
+        "requiresSubscription": false,
+        "isFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Tawhid Bin Omar",
+          "url": "mailto:nokkhotropoth@gmail.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "DEADBOOT",
+          "url": "https://nokkhotropoth.pages.dev/"
+        },
+        "featureList": [
+          "10 handcrafted rooms with par times and death ghosts",
+          "Death-triggered room mutations and patch card choices",
+          "Custom level builder with playable custom stages",
+          "Endless parkour with procedural course generation",
+          "Three story endings: DELETE, KEEP RUNNING, SEND",
+          "Unlockable cutscenes and 9 collectible files",
+          "Mobile touch controls with on-screen thumbstick and buttons",
+          "Accessibility options: CRT filter, reduced effects, shake and flash reduction",
+          "Procedural Web Audio soundtrack and sound effects",
+          "Offline-playable, zero install, zero accounts"
+        ]
+      }
+    </script>
   </head>
   <body>
+    <noscript>
+      <section>
+        <h1>DEADBOOT — Free Browser Platformer Where Dying Rewrites the Level</h1>
+        <p>Play DEADBOOT free online in your browser. No install, no account, no ads. A pixel-art platformer where every death leaves a solid ghost block and triggers a room mutation. Explore 10 handcrafted levels with par times, death-triggered mutations and patch cards, a custom level builder, endless procedurally generated parkour, three story endings (DELETE, KEEP RUNNING, SEND), unlockable cutscenes, 9 collectible files, mobile touch controls, and accessibility options (CRT filter, reduced effects, shake and flash reduction). Built with vanilla JavaScript, HTML5 Canvas, and procedural Web Audio.</p>
+        <h2>Features</h2>
+        <ul>
+          <li>10 handcrafted rooms with par times and persistent death ghosts</li>
+          <li>Death-triggered room mutations and 2-choice patch card selector (Rooms 4–9)</li>
+          <li>Custom level builder: paint, erase, validate, and play your own stages</li>
+          <li>Endless parkour mode with procedural course generation and streak tracking</li>
+          <li>Three story endings plus New Game Plus and cutscene gallery (C0–C4, E1–E3)</li>
+          <li>9 collectible files (README.txt through unsent.txt) with a field guide</li>
+          <li>Mobile touch controls: on-screen thumbstick, JUMP, DASH, OK buttons</li>
+          <li>Accessibility: CRT scanlines, reduced motion/flash, shake levels, fast respawn</li>
+          <li>Procedural Web Audio soundtrack and sound effects — zero external audio files</li>
+          <li>Offline-playable progressive web game, MIT licensed</li>
+        </ul>
+        <p>Play DEADBOOT — the free browser platformer where dying rewrites the level — at DEADBOOT.</p>
+      </section>
+    </noscript>
     <canvas id="display" width="960" height="540" tabindex="0" aria-label="DEADBOOT"></canvas>
 
     <div id="touch-ui" data-touch-ui="1" aria-hidden="true">
@@ -310,6 +481,28 @@
       <div class="rotate-sub" data-touch-ui="1">TURN YOUR PHONE SIDEWAYS TO PLAY</div>
       <button id="rotate-dismiss-btn" type="button" data-touch-ui="1">CONTINUE ANYWAY</button>
     </div>
+
+    <details id="about-card">
+      <summary>ABOUT DEADBOOT</summary>
+      <div class="about-body">
+        <h3>DEADBOOT — Free Browser Platformer</h3>
+        <p>A platformer where dying rewrites the level. Play free online — no install, no account. Every death leaves a ghost block and mutates the room.</p>
+        <h3>What we offer</h3>
+        <ul>
+          <li>10 handcrafted rooms with par times and death ghosts</li>
+          <li>Death-triggered mutations + patch card choices (Rooms 4–9)</li>
+          <li>Custom level builder — design and play your own stages</li>
+          <li>Endless parkour with procedural generation</li>
+          <li>Three story endings: DELETE, KEEP RUNNING, SEND</li>
+          <li>Cutscenes C0–C4, endings E1–E3, New Game Plus</li>
+          <li>9 collectible files and field guide</li>
+          <li>Mobile touch controls: thumbstick, JUMP, DASH, OK</li>
+          <li>Accessibility: CRT, reduced effects, shake &amp; flash reduction</li>
+          <li>Procedural Web Audio — zero external audio files</li>
+        </ul>
+        <p>Play DEADBOOT free in your browser on desktop and mobile.</p>
+      </div>
+    </details>
 
     <script type="module" src="/src/main.js"></script>
   </body>
